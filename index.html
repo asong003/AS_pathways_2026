@@ -22,14 +22,35 @@
 
         alert(benugo);
 
-        age = age + 2
+        age = age + length
 
         console.log(age * 8);
         console.log(length + 17);
 
+        var ListOfFruit = [
+            'watermelon',
+            'mango',
+            'pomegranate'
+        ]; // a list / array
+
+        var ListOfImages = [
+            'https://tse2.mm.bing.net/th/id/OIP.-WPHxg-NJ47lj92_nvpMyQHaEc?r=0&rs=1&pid=ImgDetMain&o=7&rm=3',
+            'https://th.bing.com/th/id/R.a22893a84d61b920fae495331625d50b?rik=ggfE4m5g7pQMLw&pid=ImgRaw&r=0'
+        ];
+        ListOfFruit[3]= 'persimmon';
+        alert(ListOfFruit[3]);
+        // this doesn't work because annik doesn't exist yet - program is read from top down
+        document.getElementById("annik").innerText = "This is the Annik Init output";
+
+        function init() {
+            document.getElementById("annik").innerText = "This is the Annik Init output";
+        }
+
+
     </script>
 </head>
-<body>
+<body onload="init()">
+
     <!-- we have to use this format of comments versus the // above if we're commenting in the body -->
 
     <p class="top" id="annik">Hi</p>
